@@ -1,0 +1,6 @@
+{
+  "name": "Smart Expense Tracker",
+  "description": "A feature-rich, beautiful, offline-first personal finance tracker with AI smart insights powered by Gemini, savings goals, budgets, and comprehensive reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
